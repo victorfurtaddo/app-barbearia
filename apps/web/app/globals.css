@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 26% 97%;
+  --foreground: 220 18% 12%;
+  --muted: 214 22% 92%;
+  --border: 214 18% 84%;
+  --primary: 174 62% 28%;
+  --accent: 354 63% 48%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+}
+

@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Next.js / frontend builds
+.next/
+out/
+dist/
+build/
+
+# Go builds and test artifacts
+bin/
+*.exe
+*.test
+*.out
+coverage.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local databases and runtime files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+tmp/
+temp/
+
+# Caches
+.cache/
+.turbo/
+.parcel-cache/
+.eslintcache
+*.tsbuildinfo
+
+# Docker/local overrides
+docker-compose.override.yml
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
